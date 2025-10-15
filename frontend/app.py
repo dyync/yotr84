@@ -2088,7 +2088,7 @@ def llm_prompt(*params):
                 vllm_start_response = requests.post(BACKEND_URL, json={
                     "method":"start",
                     "model":"container_vllm_xoo"
-                }, timeout=60)
+                }, timeout=300)
 
                 print(f'[llm_prompt] vllm_start_response: {vllm_start_response} ...')
                 logging.info(f'[llm_prompt] vllm_start_response: {vllm_start_response} ...')
@@ -2107,7 +2107,7 @@ def llm_prompt(*params):
                     "port":1370,
                     "model":"Qwen/Qwen2.5-1.5B-Instruct",
                     "tensor_parallel_size":1,
-                    "gpu_memory_utilization":0.87,
+                    "gpu_memory_utilization":0.7,
                     "max_model_len":4096
                 }, timeout=60)
 
